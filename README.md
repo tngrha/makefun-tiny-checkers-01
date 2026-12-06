@@ -13,3 +13,6 @@ unseeded randomness: the same position always gets the same move.
 
 The readable source is `source.py` (kept beside the repository, not
 committed); `main.py` was produced from it with `makefun compress`.
+
+v4 uses a fixed 30M-node trial budget with capture quiescence and scored
+~1175 mean practice Elo locally.
